@@ -9,6 +9,6 @@ Full-stack developer from the Netherlands. I build web apps, mobile apps, Shopif
 **Recent client work**
 - JS Detail Studio: auto detailing website
 - JVE Elektra: electrician website
-- Nail studio website
+- [Roxbiab](https://roxbiab-test.netlify.app): nail studio website
 
 📫 Available for freelance work on [Upwork](JOUW-UPWORK-LINK)
