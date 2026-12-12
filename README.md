@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Jayden 👋
 
-<!--
-**jaydendekker/JaydenDekker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer from the Netherlands. I build web apps, mobile apps, Shopify apps and fast websites for small businesses.
 
-Here are some ideas to get you started:
+**Currently building:** [StockGrip](https://inventaria.nl), an inventory app for installers and tradespeople. Barcode scanning, offline-first sync, AI-powered import, on web, iOS and Android. *(Private repo.)*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** TypeScript · React · Supabase (PostgreSQL) · Capacitor · Tailwind · Astro · Shopify apps · Playwright/Vitest
+
+**Recent client work**
+- JS Detail Studio: auto detailing website
+- JVE Elektra: electrician website
+- Nail studio website
+
+📫 Available for freelance work on [Upwork](JOUW-UPWORK-LINK)
