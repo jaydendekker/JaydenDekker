@@ -14,4 +14,4 @@ Full-stack developer from the Netherlands. I build web apps, mobile apps, Shopif
 - JVE Elektra: electrician website
 - [Roxbiab](https://roxbiab-test.netlify.app): nail studio website
 
-📫 Available for freelance work on [Upwork](JOUW-UPWORK-LINK)
+📫 Available for freelance work on [Upwork](https://www.upwork.com/freelancers/~014994f1ac7d05b3b4)
